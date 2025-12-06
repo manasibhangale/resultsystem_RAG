@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Data & temporary files
+uploads/
+pdf_images/
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.txt
+*.index
+
+# Model caches
+*.bin
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
